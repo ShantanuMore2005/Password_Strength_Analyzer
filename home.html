@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PASSGUARD | Password Security</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="landing-page">
+
+<nav class="landing-nav">
+    <a href="/" class="brand">
+        <svg viewBox="0 0 100 110" class="brand-logo">
+            <path d="M50 5 L90 20 V52 C90 78 72 96 50 106 C28 96 10 78 10 52 V20 Z"
+                  fill="none" stroke="currentColor" stroke-width="6"/>
+            <rect x="32" y="47" width="36" height="29"
+                  rx="6" fill="currentColor"/>
+            <path d="M39 47 V37 A11 11 0 0 1 61 37 V47"
+                  fill="none" stroke="currentColor" stroke-width="6"/>
+            <circle cx="50" cy="59" r="4" fill="#0b1120"/>
+        </svg>
+
+        <span>PASS<span>GUARD</span></span>
+    </a>
+
+    <a href="{{ url_for('analyzer') }}" class="nav-button">
+        Launch Analyzer →
+    </a>
+</nav>
+
+<main>
+
+<section class="hero">
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <div class="hero-content">
+
+        <div class="security-badge">
+            <span class="live-dot"></span>
+            YOUR PASSWORD. YOUR SECURITY.
+        </div>
+
+        <div class="hero-shield">
+            <svg viewBox="0 0 100 110">
+                <path d="M50 5 L90 20 V52 C90 78 72 96 50 106 C28 96 10 78 10 52 V20 Z"
+                      fill="none" stroke="currentColor"
+                      stroke-width="5"/>
+                <rect x="32" y="47" width="36" height="29"
+                      rx="6" fill="currentColor"/>
+                <path d="M39 47 V37 A11 11 0 0 1 61 37 V47"
+                      fill="none" stroke="currentColor"
+                      stroke-width="5"/>
+                <circle cx="50" cy="59" r="4" fill="#0b1120"/>
+            </svg>
+        </div>
+
+        <p class="hero-tag">ADVANCED PASSWORD PROTECTION</p>
+
+        <h1>
+            Secure Your Digital<br>
+            <span>Identity.</span>
+        </h1>
+
+        <p class="hero-description">
+            Analyze password strength, detect security risks,
+            and generate stronger passwords with PASSGUARD.
+            Take control of your digital security.
+        </p>
+
+        <a href="{{ url_for('analyzer') }}" class="get-started">
+            Get Started <span>→</span>
+        </a>
+
+        <p class="hero-note">
+            <span>✓</span> Privacy-focused
+            <span>✓</span> Real-time analysis
+            <span>✓</span> Secure generation
+        </p>
+
+    </div>
+
+    <div class="scroll-indicator">
+        <span></span>
+        EXPLORE FEATURES
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="section-heading">
+        <p>WHAT WE OFFER</p>
+        <h2>Powerful Security Tools</h2>
+        <span>
+            Everything you need to understand and improve
+            your password security.
+        </span>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">◈</div>
+            <h3>Password Analysis</h3>
+            <p>
+                Analyze password strength, character variety
+                and estimated entropy in real time.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⌕</div>
+            <h3>Risk Detection</h3>
+            <p>
+                Identify repeated characters, sequential
+                patterns and predictable passwords.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⚿</div>
+            <h3>Password Generator</h3>
+            <p>
+                Generate random passwords using secure
+                cryptographic randomness.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>Security Assessment</h3>
+            <p>
+                Understand password weaknesses and
+                receive useful security recommendations.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="landing-footer">
+    <p>© 2027 PASSGUARD. Password Security & Risk Assessment System.</p>
+    <p>Built for a safer digital world.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASSGUARD | Security Analyzer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="analyzer-page">
+
+<nav class="analyzer-nav">
+    <a href="/" class="brand">
+        <svg viewBox="0 0 100 110" class="brand-logo">
+            <path d="M50 5 L90 20 V52 C90 78 72 96 50 106 C28 96 10 78 10 52 V20 Z"
+                  fill="none" stroke="currentColor" stroke-width="6"/>
+            <rect x="32" y="47" width="36" height="29"
+                  rx="6" fill="currentColor"/>
+            <path d="M39 47 V37 A11 11 0 0 1 61 37 V47"
+                  fill="none" stroke="currentColor" stroke-width="6"/>
+            <circle cx="50" cy="59" r="4" fill="#0b1120"/>
+        </svg>
+        <span>PASS<span>GUARD</span></span>
+    </a>
+
+    <a href="/" class="back-home">← Home</a>
+</nav>
+
+<div class="container">
+
+    <div class="analyzer-heading">
+        <div class="analyzer-badge">
+            <span class="live-dot"></span>
+            SECURITY ANALYSIS ACTIVE
+        </div>
+
+        <h1>Password Security Analyzer</h1>
+        <p>Analyze, evaluate and improve your password security.</p>
+    </div>
+
+    <div class="analyzer-panel">
+
+        <div class="panel-heading">
+            <span class="panel-icon">◈</span>
+            <h3>Password Analysis</h3>
+        </div>
+
+        <div class="input-box">
+            <input type="password" id="password"
+                   placeholder="Enter your password">
+            <button id="toggle">Show</button>
+        </div>
+
+        <h3 id="strength">Enter a password</h3>
+
+        <div class="meter">
+            <div id="bar"></div>
+        </div>
+
+        <div class="panel-heading">
+            <span class="panel-icon">✓</span>
+            <h3>Security Checklist</h3>
+        </div>
+
+        <ul id="checks">
+            <li id="length">At least 8 characters</li>
+            <li id="upper">Uppercase letter</li>
+            <li id="lower">Lowercase letter</li>
+            <li id="number">Number</li>
+            <li id="special">Special character</li>
+        </ul>
+
+        <p id="entropy">Entropy: 0 bits</p>
+        <p id="suggestion">Enter a password to begin.</p>
+
+    </div>
+
+    <div class="analyzer-panel risk-panel">
+
+        <div class="panel-heading">
+            <span class="panel-icon">⌕</span>
+            <h3>Advanced Risk Detection</h3>
+        </div>
+
+        <p class="panel-description">
+            Identify predictable password patterns and security weaknesses.
+        </p>
+
+        <ul id="riskChecks">
+            <li id="repeated">Repeated characters</li>
+            <li id="sequential">Sequential patterns</li>
+            <li id="keyboard">Keyboard patterns</li>
+            <li id="common">Common password patterns</li>
+        </ul>
+
+    </div>
+
+    <div class="analyzer-panel generator-panel">
+
+        <div class="panel-heading">
+            <span class="panel-icon">⚿</span>
+            <h3>Secure Password Generator</h3>
+        </div>
+
+        <p class="panel-description">
+            Generate a random password using uppercase, lowercase,
+            numbers and special characters.
+        </p>
+
+        <div class="generator-info">
+            <p id="generatedLength">
+                Current password length: 0 characters
+            </p>
+            <p>Cryptographically secure random generation.</p>
+        </div>
+
+        <div class="generator-buttons">
+            <button id="generate">Generate Password ↻</button>
+            <button id="copy">Copy Password</button>
+        </div>
+
+    </div>
+
+    <div class="analyzer-footer">
+        <p>PASSGUARD | Password Security & Risk Assessment System</p>
+        <p>Stay Protected. Stay Secure.</p>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
